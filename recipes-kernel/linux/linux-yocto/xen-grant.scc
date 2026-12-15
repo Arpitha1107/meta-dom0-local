@@ -1,0 +1,2 @@
+define KFEATURE_DESCRIPTION "Enable Xen grant devices for Dom0"
+kconf non-hardware xen-grant.cfg
